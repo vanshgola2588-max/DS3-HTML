@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #dedede;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 1450px;
+    min-height: 850px;
+    border-radius: 45px;
+    padding: 80px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* LEFT SECTION */
+
+.left {
+    width: 55%;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border: 2px solid #f1d65c;
+    border-radius: 40px;
+    color: #d4b83c;
+    background: #fffbea;
+    font-weight: bold;
+    margin-bottom: 45px;
+}
+
+h1 {
+    font-size: 76px;
+    line-height: 1.1;
+    color: #080808;
+    margin-bottom: 45px;
+}
+
+.description {
+    font-size: 24px;
+    color: #888;
+    line-height: 1.7;
+    margin-bottom: 70px;
+}
+
+.contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #292929;
+}
+
+.icon {
+    background: #111020;
+    color: white;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+/* RIGHT FORM SECTION */
+
+.form-box {
+    width: 43%;
+    background: #ffca05;
+    border-radius: 35px;
+    padding: 55px;
+}
+
+.form-group {
+    margin-bottom: 35px;
+}
+
+label {
+    display: block;
+    font-size: 19px;
+    font-weight: bold;
+    color: #775900;
+    margin-bottom: 17px;
+}
+
+input, select {
+    width: 100%;
+    padding: 23px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background: #ffdf65;
+    font-size: 18px;
+    color: #333;
+}
+
+input::placeholder {
+    color: #a58c38;
+}
+
+select {
+    cursor: pointer;
+}
+
+.submit-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 25px 10px 10px;
+    border: none;
+    border-radius: 40px;
+    background: white;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.send-icon {
+    width: 55px;
+    height: 55px;
+    background: #080808;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.submit-btn:hover {
+    background: #111020;
+    color: white;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        padding: 45px 25px;
+        gap: 45px;
+    }
+
+    .left, .form-box {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .description {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+
+    .form-box {
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        border-radius: 25px;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+    }
+
+    .form-box {
+        padding: 25px 18px;
+    }
+}
