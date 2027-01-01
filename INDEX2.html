@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Movie World</title>
+<style>
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+header {
+    background: black;
+    padding: 20px;
+    color: red;
+    font-size: 25px;
+}
+.banner {
+    padding: 70px 30px;
+    background: linear-gradient(90deg, #450000, #111);
+}
+.banner h1 {
+    font-size: 40px;
+}
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+}
+.movie {
+    background: #292929;
+    margin: 15px;
+    width: 180px;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.movie:hover {
+    transform: scale(1.08);
+}
+.movie img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+button {
+    background: red;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+</style>
+</head>
+<body>
+
+<header>MOVIE WORLD</header>
+
+<div class="banner">
+<h1>Unlimited Entertainment</h1>
+<p>Discover your favourite movies.</p>
+<button>Explore Movies</button>
+</div>
+
+<h2 style="margin-left:20px;">Popular Movies</h2>
+
+<div class="movies">
+<div class="movie">
+<img src="action_movie.jpeg" alt="Action Movie">
+<h3>Action Movie</h3>
+<p>Action | 2026</p>
+</div>
+
+<div class="movie">
+<img src="adventure_movie.jpeg" alt="Adventure">
+<h3>Adventure</h3>
+<p>Adventure | 2026</p>
+</div>
+
+<div class="movie">
+<img src="comedy_movie.jpeg" alt="Comedy">
+<h3>Comedy</h3>
+<p>Comedy | 2026</p>
+</div>
+</div>
+
+</body>
+</html>
