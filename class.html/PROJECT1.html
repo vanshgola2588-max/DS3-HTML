@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Feedback System</title>
+</head>
+<body>
+
+    <h1 align="center">College Feedback System</h1>
+    <hr>
+
+    <form action="mailto:college@example.com" method="post" enctype="text/plain">
+
+        <h3>Student Details</h3>
+
+        Name:
+        <input type="text" name="Name" required>
+        <br><br>
+
+        Roll Number:
+        <input type="text" name="Roll Number" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="Email" required>
+        <br><br>
+
+        Department:
+        <select name="Department">
+            <option>CSE</option>
+            <option>IT</option>
+            <option>ECE</option>
+            <option>Mechanical</option>
+            <option>Electrical</option>
+        </select>
+
+        <hr>
+
+        <h3>Feedback Details</h3>
+
+        Subject:
+        <select name="Subject">
+            <option>Mathematics</option>
+            <option>Programming</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+            <option>Soft Skills</option>
+        </select>
+
+        <br><br>
+
+        Rate Teaching Quality:
+
+        <br>
+        <input type="radio" name="Teaching" value="Excellent"> Excellent
+        <input type="radio" name="Teaching" value="Good"> Good
+        <input type="radio" name="Teaching" value="Average"> Average
+        <input type="radio" name="Teaching" value="Poor"> Poor
+
+        <br><br>
+
+        Rate Classroom Facilities:
+
+        <br>
+        <input type="radio" name="Classroom" value="Excellent"> Excellent
+        <input type="radio" name="Classroom" value="Good"> Good
+        <input type="radio" name="Classroom" value="Average"> Average
+        <input type="radio" name="Classroom" value="Poor"> Poor
+
+        <br><br>
+
+        What do you like about the college?
+
+        <br>
+        <input type="checkbox" name="Likes" value="Teaching"> Teaching
+        <input type="checkbox" name="Likes" value="Campus"> Campus
+        <input type="checkbox" name="Likes" value="Activities"> Activities
+        <input type="checkbox" name="Likes" value="Facilities"> Facilities
+
+        <br><br>
+
+        Suggestions:
+
+        <br>
+        <textarea name="Suggestions" rows="5" cols="40"
+        placeholder="Write your suggestions here..."></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+    <p align="center">Thank You for Your Feedback!</p>
+
+</body>
+</html>
